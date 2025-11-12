@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    
+    <!-- Background circle -->
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:startColor="#1976D2"
+                android:endColor="#2E7D32"
+                android:type="linear"
+                android:angle="135" />
+        </shape>
+    </item>
+    
+    <!-- White inner circle -->
+    <item android:top="8dp" android:bottom="8dp" android:left="8dp" android:right="8dp">
+        <shape android:shape="oval">
+            <solid android:color="#FFFFFF" />
+        </shape>
+    </item>
+    
+    <!-- Dollar sign -->
+    <item android:top="20dp" android:bottom="20dp" android:left="20dp" android:right="20dp">
+        <vector
+            android:width="24dp"
+            android:height="24dp"
+            android:viewportWidth="24"
+            android:viewportHeight="24">
+            
+            <path
+                android:fillColor="#4CAF50"
+                android:pathData="M12,2L12,22M7,7C7,4.5 9,3 12,3C15,3 17,4.5 17,7C17,9.5 15,11 12,11L12,11C9,11 7,12.5 7,15C7,17.5 9,19 12,19C15,19 17,17.5 17,15"
+                android:strokeColor="#4CAF50"
+                android:strokeWidth="2"
+                android:strokeLineCap="round" />
+                
+        </vector>
+    </item>
+    
+</layer-list>

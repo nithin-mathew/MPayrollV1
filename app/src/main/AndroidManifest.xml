@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyApplication">
+        
+        <!-- Dashboard Activity (Main Launcher) -->
+        <activity
+            android:name="com.example.payrollapp.ui.DashboardActivity"
+            android:exported="true"
+            android:label="MPayroll"
+            android:theme="@style/Theme.MyApplication">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        
+        <!-- Employee Management Activities -->
+        <activity
+            android:name="com.example.payrollapp.ui.EmployeeListActivity"
+            android:label="Employee List"
+            android:parentActivityName="com.example.payrollapp.ui.DashboardActivity" />
+            
+        <activity
+            android:name="com.example.payrollapp.ui.EmployeeEditActivity"
+            android:label="Employee Details"
+            android:parentActivityName="com.example.payrollapp.ui.EmployeeListActivity" />
+        
+        <!-- Payment Management Activities -->
+        <activity
+            android:name="com.example.payrollapp.ui.SalaryPaymentActivity"
+            android:label="Salary Payments"
+            android:parentActivityName="com.example.payrollapp.ui.DashboardActivity" />
+            
+        <activity
+            android:name="com.example.payrollapp.ui.ManualPaymentActivity"
+            android:label="Manual Payment"
+            android:parentActivityName="com.example.payrollapp.ui.DashboardActivity" />
+        
+        <!-- Reports Activity -->
+        <activity
+            android:name="com.example.payrollapp.ui.ReportsActivity"
+            android:label="Reports"
+            android:parentActivityName="com.example.payrollapp.ui.DashboardActivity" />
+            
+    </application>
+
+</manifest>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M54,54m-50,0a50,50 0,1 1,100 0a50,50 0,1 1,-100 0" />
+    
+    <!-- Inner Circle -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M54,54m-42,0a42,42 0,1 1,84 0a42,42 0,1 1,-84 0" />
+    
+    <!-- Dollar Sign -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,20L54,88M44,30C44,25 48,22 54,22C60,22 64,25 64,30C64,35 60,38 54,38L54,38C48,38 44,41 44,46C44,51 48,54 54,54C60,54 64,57 64,62C64,67 60,70 54,70C48,70 44,67 44,62"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round" />
+    
+    <!-- Person Icon -->
+    <group android:translateX="32" android:translateY="32">
+        <!-- Head -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M12,12m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+        
+        <!-- Body -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M12,20C16,20 20,24 20,28L20,36C20,38 18,40 16,40L8,40C6,40 4,38 4,36L4,28C4,24 8,20 12,20Z" />
+    </group>
+    
+    <!-- Document/Money Icon -->
+    <group android:translateX="64" android:translateY="32">
+        <!-- Document -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M4,4L20,4L20,40L4,40Z" />
+        
+        <!-- Lines representing text/amounts -->
+        <path
+            android:strokeColor="#4CAF50"
+            android:strokeWidth="2"
+            android:pathData="M8,12L16,12M8,18L16,18M8,24L14,24" />
+        
+        <!-- Dollar symbol on document -->
+        <path
+            android:fillColor="#4CAF50"
+            android:pathData="M12,28C14,28 16,30 16,32C16,34 14,36 12,36C10,36 8,34 8,32C8,30 10,28 12,28Z" />
+    </group>
+    
+</vector>

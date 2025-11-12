@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Main payroll icon -->
+    <group android:translateX="54" android:translateY="54">
+        
+        <!-- Calculator/Document Background -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M-20,-25L20,-25A5,5 0,0 1,25 -20L25,20A5,5 0,0 1,20 25L-20,25A5,5 0,0 1,-25 20L-25,-20A5,5 0,0 1,-20 -25Z" />
+        
+        <!-- Header bar -->
+        <path
+            android:fillColor="#4CAF50"
+            android:pathData="M-20,-25L20,-25A5,5 0,0 1,25 -20L25,-12L-25,-12L-25,-20A5,5 0,0 1,-20 -25Z" />
+        
+        <!-- Dollar symbol -->
+        <path
+            android:fillColor="#4CAF50"
+            android:pathData="M0,-8L0,8M-6,-2C-6,-4 -4,-6 0,-6C4,-6 6,-4 6,-2C6,0 4,2 0,2L0,2C-4,2 -6,4 -6,6C-6,8 -4,10 0,10C4,10 6,8 6,6"
+            android:strokeColor="#4CAF50"
+            android:strokeWidth="2"
+            android:strokeLineCap="round" />
+        
+        <!-- Money/salary lines -->
+        <path
+            android:strokeColor="#E0E0E0"
+            android:strokeWidth="1.5"
+            android:pathData="M-15,15L15,15M-15,18L10,18M-15,21L12,21" />
+        
+        <!-- Person icon in corner -->
+        <group android:translateX="15" android:translateY="-15" android:scaleX="0.4" android:scaleY="0.4">
+            <!-- Head -->
+            <path
+                android:fillColor="#4CAF50"
+                android:pathData="M0,0m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" />
+            
+            <!-- Body -->
+            <path
+                android:fillColor="#4CAF50"
+                android:pathData="M0,12C6,12 12,18 12,24L12,32C12,35 9,38 6,38L-6,38C-9,38 -12,35 -12,32L-12,24C-12,18 -6,12 0,12Z" />
+        </group>
+        
+    </group>
+    
+</vector>
